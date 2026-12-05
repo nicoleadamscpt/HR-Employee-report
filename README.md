@@ -2,17 +2,19 @@
 
 ## Dashboard Preview
 
-https://github.com/user-attachments/assets/49c0456c-19ec-4e1e-9513-5885b4c32a58
+
+
+https://github.com/user-attachments/assets/ed7687db-43e4-4e40-83e2-0d08015cf84b
+
+
 
 ## Business Problem
-- As the year wrapped up in 2023, a small retail store
-  wanted to know which holidays had the best revenue due to
-  sales and which demographics produced the most revenue and which products were most popular per   demographic.
+- A company under an undisclosed name provided data towards their analyst to confirm if employees were being paid fairly based on their performance and how many employees were in their department.
 
 ## Tools & Skills Used
-* **Excel:** aggregations, Case filtering, CTE's, Window Functions
+* **Excel:** Data cleaning and pivot table creation for further Analysis
 * **Power BI:** Data modeling, DAX measures, and interactive dashboarding
-* **Dataset:** Dataset provided on Kaggle.com.
+* **Dataset:** Synthetic Dataset provided on Kaggle.com.
 
 ## Key Findings & Recommendations
 
